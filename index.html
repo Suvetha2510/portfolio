@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A. Suvetha – MCA Student, Full Stack Developer & AI Cloud Enthusiast based in Puducherry, India. Portfolio showcasing projects, skills and certifications." />
+  <meta name="keywords" content="Suvetha, Full Stack Developer, MCA, AI, Cloud, Python, Flask, Machine Learning, Portfolio" />
+  <meta name="author" content="A. Suvetha" />
+  <meta property="og:title" content="A. Suvetha | Full Stack Developer & AI Enthusiast" />
+  <meta property="og:description" content="Portfolio of A. Suvetha – MCA Student | Full Stack Developer | AI & Cloud Enthusiast" />
+  <meta property="og:type" content="website" />
+  <title>A. Suvetha | Full Stack Developer & AI Enthusiast</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── CURSOR ─────────────────────────────────────── -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ─── LOADER ────────────────────────────────────── -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">S</span>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- ─── NAV ───────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>Suvetha<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#certifications" class="nav-link">Certs</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ──────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-name reveal-up" style="--delay:.1s">
+        <span class="name-first">A.</span> Suvetha
+      </h1>
+      <div class="hero-roles reveal-up" style="--delay:.2s">
+        <span class="role-static">I'm a </span>
+        <span class="role-cycle" id="roleCycle"></span>
+        <span class="role-cursor">|</span>
+      </div>
+      <p class="hero-location reveal-up" style="--delay:.3s">
+        <i class="fa-solid fa-location-dot"></i> Puducherry, India
+      </p>
+      <div class="hero-actions reveal-up" style="--delay:.4s">
+        <a href="#projects" class="btn btn-primary">
+          View My Work <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="./assets/resume.pdf" download="A_Suvetha_Resume.pdf" class="btn btn-outline">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+      </div>
+      <div class="hero-socials reveal-up" style="--delay:.5s">
+        <a href="https://www.linkedin.com/in/suvetha-a-98b013403" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/Suvetha2510" target="_blank" class="social-icon" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:Suvethajai04@gmail.com" class="social-icon" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <img src="./assets/profile.jpg" alt="A. Suvetha" class="profile-img" onerror="this.src='https://ui-avatars.com/api/?name=A+Suvetha&background=0d1321&color=3b82f6&size=256&bold=true';" loading="eager" />
+        </div>
+        <svg class="ring-svg" viewBox="0 0 220 220">
+          <circle cx="110" cy="110" r="100" fill="none" stroke="url(#ringGrad)" stroke-width="1.5" stroke-dasharray="8 4"/>
+          <defs>
+            <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#3b82f6"/>
+              <stop offset="100%" stop-color="#0ea5e9"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="ring-badge rb-1"><i class="fa-brands fa-python"></i></div>
+        <div class="ring-badge rb-2"><i class="fa-solid fa-cloud"></i></div>
+        <div class="ring-badge rb-3"><i class="fa-solid fa-brain"></i></div>
+        <div class="ring-badge rb-4"><i class="fa-brands fa-js"></i></div>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-label reveal-up">About Me</div>
+      <div class="about-grid">
+        <div class="about-text reveal-up">
+          <h2 class="section-title">Building Tomorrow's<br/><span class="accent">Solutions Today</span></h2>
+          <p class="about-para">
+            Motivated MCA postgraduate with a strong foundation in programming, full stack development,
+            machine learning, and cloud technologies. Passionate about building innovative solutions
+            using AI, web development, and data-driven applications.
+          </p>
+          <p class="about-para">
+            Currently pursuing an MCA at Christ College of Engineering and Technology, Puducherry. 
+            I am dedicated to applying my technical skills to real-world projects while continuously evolving as a software professional.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="9">0</span>
+              <span class="stat-label">CGPA (MCA)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="5">0</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards reveal-right">
+          <div class="info-card">
+            <i class="fa-solid fa-map-pin"></i>
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-value">Puducherry, India</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span class="info-label">Email</span>
+              <a href="mailto:Suvethajai04@gmail.com" class="info-value link">Suvethajai04@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span class="info-label">Phone</span>
+              <a href="tel:+919342713242" class="info-value link">+91 93427 13242</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="fa-brands fa-github"></i>
+            <div>
+              <span class="info-label">GitHub</span>
+              <a href="https://github.com/Suvetha2510" target="_blank" class="info-value link">Suvetha2510</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="fa-brands fa-linkedin"></i>
+            <div>
+              <span class="info-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/suvetha-a-98b013403" target="_blank" class="info-value link">suvetha-a</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ────────────────────────────────────── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-label reveal-up">Technical Skills</div>
+      <h2 class="section-title centered reveal-up">My <span class="accent">Arsenal</span></h2>
+      <p class="section-sub reveal-up">Technologies and tools I work with to build impactful solutions</p>
+
+      <div class="skills-grid reveal-up">
+        <div class="skill-category">
+          <h3 class="cat-title"><i class="fa-solid fa-code"></i> Languages</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span class="skill-name">Python</span><div class="bar-track"><div class="bar-fill" data-width="88"></div></div><span class="skill-pct">88%</span></div>
+            <div class="skill-bar"><span class="skill-name">JavaScript</span><div class="bar-track"><div class="bar-fill" data-width="78"></div></div><span class="skill-pct">78%</span></div>
+            <div class="skill-bar"><span class="skill-name">C / C++</span><div class="bar-track"><div class="bar-fill" data-width="72"></div></div><span class="skill-pct">72%</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><i class="fa-solid fa-layer-group"></i> Frontend</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span class="skill-name">HTML / CSS</span><div class="bar-track"><div class="bar-fill" data-width="90"></div></div><span class="skill-pct">90%</span></div>
+            <div class="skill-bar"><span class="skill-name">JavaScript</span><div class="bar-track"><div class="bar-fill" data-width="78"></div></div><span class="skill-pct">78%</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><i class="fa-solid fa-server"></i> Backend & DB</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span class="skill-name">Flask</span><div class="bar-track"><div class="bar-fill" data-width="82"></div></div><span class="skill-pct">82%</span></div>
+            <div class="skill-bar"><span class="skill-name">MySQL</span><div class="bar-track"><div class="bar-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+            <div class="skill-bar"><span class="skill-name">SQLite</span><div class="bar-track"><div class="bar-fill" data-width="72"></div></div><span class="skill-pct">72%</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><i class="fa-solid fa-brain"></i> Core Areas</h3>
+          <div class="tech-pills">
+            <span class="pill">Machine Learning</span>
+            <span class="pill">Artificial Intelligence</span>
+            <span class="pill">Cloud Computing</span>
+            <span class="pill">Full Stack Dev</span>
+            <span class="pill">NLP</span>
+            <span class="pill">Data Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─────────────────────────────────── -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-label reveal-up">Education</div>
+      <h2 class="section-title centered reveal-up">Academic <span class="accent">Journey</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-degree">Master of Computer Applications (MCA)</h3>
+                <p class="tl-school">Christ College of Engineering and Technology</p>
+                <p class="tl-location"><i class="fa-solid fa-location-dot"></i> Puducherry</p>
+              </div>
+              <div class="tl-right">
+                <span class="tl-year">2024 – Present</span>
+                <span class="tl-cgpa">CGPA 9.43</span>
+              </div>
+            </div>
+            <div class="tl-tags">
+              <span class="tl-tag">Full Stack Dev</span>
+              <span class="tl-tag">Machine Learning</span>
+              <span class="tl-tag">Cloud Computing</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-up" style="--delay:.15s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-degree">Bachelor of Computer Applications (BCA)</h3>
+                <p class="tl-school">Idhaya College of Arts and Science for Women</p>
+              </div>
+              <div class="tl-right">
+                <span class="tl-year">Completed</span>
+                <span class="tl-cgpa">CGPA 7.57</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ──────────────────────────────────── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-label reveal-up">Projects</div>
+      <h2 class="section-title centered reveal-up">What I've <span class="accent">Built</span></h2>
+      <p class="section-sub reveal-up">Real-world projects solving real-world problems</p>
+      <div class="projects-grid">
+
+        <article class="project-card reveal-up">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="card-num">01</div>
+          </div>
+          <h3 class="card-title">Fake Job Detection</h3>
+          <p class="card-desc">Developed a machine learning model to classify job postings as genuine or fake using preprocessing and feature extraction techniques.</p>
+          <div class="card-tags">
+            <span>Python</span><span>ML</span><span>NLP</span><span>Scikit-learn</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" style="--delay:.1s">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-newspaper"></i></div>
+            <div class="card-num">02</div>
+          </div>
+          <h3 class="card-title">Fake News Detection</h3>
+          <p class="card-desc">Built a classification model using NLP techniques including TF-IDF vectorization to reliably detect misinformation in news content.</p>
+          <div class="card-tags">
+            <span>Python</span><span>TF-IDF</span><span>NLP</span><span>Classification</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up" style="--delay:.2s">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-recycle"></i></div>
+            <div class="card-num">03</div>
+          </div>
+          <h3 class="card-title">E-Waste Management System</h3>
+          <p class="card-desc">Smart system for e-waste collection, monitoring and analytics leveraging cloud computing and data analytics for sustainable impact.</p>
+          <div class="card-tags">
+            <span>Cloud</span><span>Data Analytics</span><span>Python</span><span>Dashboard</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CERTIFICATIONS ────────────────────────────── -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section-label reveal-up">Certifications</div>
+      <h2 class="section-title centered reveal-up">Verified <span class="accent">Credentials</span></h2>
+      <div class="cert-grid">
+        <div class="cert-card reveal-up">
+          <div class="cert-logo"><i class="fa-solid fa-certificate"></i></div>
+          <div class="cert-body">
+            <h3 class="cert-title">Introduction to Machine Learning</h3>
+            <p class="cert-issuer">NPTEL – National Programme on Technology Enhanced Learning</p>
+            <div class="cert-footer">
+              <span class="cert-score">Score: 60%</span>
+              <span class="cert-badge">Certified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ───────────────────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-label reveal-up">Contact</div>
+      <h2 class="section-title centered reveal-up">Let's <span class="accent">Connect</span></h2>
+      <p class="section-sub reveal-up">Open to internships, full-time roles, freelance projects, and collaboration opportunities</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal-up">
+          <a href="mailto:Suvethajai04@gmail.com" class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="ci-label">Email</span>
+              <span class="ci-value">Suvethajai04@gmail.com</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square ci-arrow"></i>
+          </a>
+          <a href="tel:+919342713242" class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="ci-label">Phone</span>
+              <span class="ci-value">+91 93427 13242</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square ci-arrow"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/suvetha-a-98b013403" target="_blank" class="contact-item">
+            <div class="ci-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div>
+              <span class="ci-label">LinkedIn</span>
+              <span class="ci-value">suvetha-a-98b013403</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square ci-arrow"></i>
+          </a>
+          <a href="https://github.com/Suvetha2510" target="_blank" class="contact-item">
+            <div class="ci-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <span class="ci-label">GitHub</span>
+              <span class="ci-value">Suvetha2510</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square ci-arrow"></i>
+          </a>
+          <a href="./assets/resume.pdf" download="A_Suvetha_Resume.pdf" class="btn btn-primary btn-full reveal-up" style="--delay:.1s">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+        </div>
+
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-form reveal-right" id="contactForm">
+          <input type="hidden" name="access_key" value="f5d33a85-1f40-4a34-87da-6903c9d2739e">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Opportunity / Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hi Suvetha, I'd love to connect about…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>Suvetha<span class="logo-bracket">/&gt;</span>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/suvetha-a-98b013403" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Suvetha2510" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:Suvethajai04@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>© 2025 A. Suvetha. Crafted with <i class="fa-solid fa-heart" style="color:#ef4444"></i> in Puducherry</p>
+        <p class="footer-stack">Built with HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
